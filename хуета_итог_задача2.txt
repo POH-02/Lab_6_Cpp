@@ -1,0 +1,3 @@
+0 green 20
+1 red 15
+2 blue 5.5
